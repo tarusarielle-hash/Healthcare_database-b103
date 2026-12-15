@@ -12,7 +12,7 @@ This is a relational SQL database for a Healthcare system. It manages patient an
 3. Run the whole file from top to bottom.
 4. The tables are created, filled with sample data, and queries
 ## ER Diagram
- ![ER diagram of the healthcare database] (Healthcare system ER diagram.drawio.png)
+ ![ER diagram of the healthcare database] (Healthcare system ER diagram.drawio)
 ## Demo Video
  [Watch the project demo](https://1drv.ms/v/c/8ed4537e37b918a9/IQCcjRmxRGl8S42M6U1yAb97AZblWlJIH0QVDjeDaMHog0k?e=JlaHuS)
 ## Author
