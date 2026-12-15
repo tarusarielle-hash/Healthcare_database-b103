@@ -5,6 +5,7 @@ This is a relational SQL database for a Healthcare system. It manages patient an
 -- `.gitattributes` - Git settings (created automatically)
 -- ` README.md` - project description and instructions
 -- `Script-1.sql` - table creation, sample data and queries
+-- `Healthcare system ER diagram.drawio.png` - ER diagram of the system.
 ## How to run
 1. Open DBeaver and use DBngin (must be running).
 2. Open `Script-1.sql`.
